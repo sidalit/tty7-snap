@@ -15,7 +15,7 @@ description: |
 license: Apache-2.0
 grade: stable
 confinement: strict
-website: https://github.com/l0ng-ai/tty7
+website: https://tty7.io/
 source-code:
   - https://github.com/l0ng-ai/tty7
   - https://github.com/sidalit/tty7-snap
